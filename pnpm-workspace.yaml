@@ -1,0 +1,8 @@
+# typescript-eslint 8 still uses the TypeScript 6 compiler API.
+packageExtensions:
+    typescript-eslint@8:
+        dependencies:
+            typescript: ~6.0.3
+
+overrides:
+    "typescript-eslint@8>typescript:peer": "-"

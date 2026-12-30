@@ -1,6 +1,6 @@
 <script module lang="ts">
     type Glob = Record<string, { default: string }>;
-    const Icons: Glob = import.meta.glob("$lib/assets/icons/*.svg", {
+    const Icons: Glob = import.meta.glob("./icons/*.svg", {
         eager: true,
         query: "?raw"
     });
@@ -19,7 +19,7 @@
 
     let { name, width, height, fill = "currentColor" }: Props = $props();
 
-    const filename = $derived(`/src/lib/assets/icons/${name.toLowerCase()}.svg`);
+    const filename = $derived(`./icons/${name.toLowerCase()}.svg`);
     const html = $derived(
         Icons[filename].default.replace(
             "<svg",

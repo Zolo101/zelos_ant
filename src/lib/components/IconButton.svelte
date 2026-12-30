@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Icons from "$lib/assets/Icons.svelte";
+    import Icons from "#lib/assets/Icons.svelte";
 
     const { icon, class: classNames = "", hotkey = "", ...rest } = $props();
 </script>

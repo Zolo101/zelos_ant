@@ -1,7 +1,7 @@
 <script lang="ts">
-    import { loadSnapshot, type PhotoSave, type Save, type Tile } from "$lib/stores.svelte";
-    import type Game from "$lib/Game.svelte";
-    import type Renderer from "$lib/render/webgl2.svelte";
+    import { loadSnapshot, type PhotoSave, type Save, type Tile } from "#lib/stores.svelte.ts";
+    import type Game from "#lib/Game.svelte.ts";
+    import type Renderer from "#lib/render/webgl2.svelte.ts";
     import type { WorkspaceSvg } from "blockly";
     import SaveComponent from "./SaveComponent.svelte";
 

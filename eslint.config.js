@@ -6,7 +6,6 @@ import svelte from "eslint-plugin-svelte";
 import { defineConfig } from "eslint/config";
 import globals from "globals";
 import ts from "typescript-eslint";
-import svelteConfig from "./svelte.config.js";
 
 const gitignorePath = path.resolve(import.meta.dirname, ".gitignore");
 
@@ -29,10 +28,8 @@ export default defineConfig(
         files: ["**/*.svelte", "**/*.svelte.ts", "**/*.svelte.js"],
         languageOptions: {
             parserOptions: {
-                projectService: true,
-                extraFileExtensions: [".svelte"],
-                parser: ts.parser,
-                svelteConfig
+                // The Svelte plugin's type-aware rules still require the TypeScript 6 API.
+                parser: ts.parser
             }
         }
     },

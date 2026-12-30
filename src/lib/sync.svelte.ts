@@ -1,4 +1,4 @@
-import { browser } from "$app/environment";
+import { browser } from "$app/env";
 
 export default function sync<T extends object>(key: string, initialValue: T) {
     let value = initialValue;

@@ -1,7 +1,7 @@
 <script lang="ts">
-    import { type PhotoSave } from "$lib/stores.svelte";
+    import { type PhotoSave } from "#lib/stores.svelte.ts";
     import { devicePixelRatio } from "svelte/reactivity/window";
-    import { getBackgroundColour, getForegroundColour } from "$lib/util";
+    import { getBackgroundColour, getForegroundColour } from "#lib/util.ts";
 
     let {
         save,

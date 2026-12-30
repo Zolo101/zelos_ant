@@ -3,11 +3,11 @@
 
     // It sucks that this plugin forces us to import 200kb worth of blockly stuff we don't use
     import "@blockly/field-colour-hsv-sliders";
-    import Controls from "../lib/components/page/Tabs.svelte";
+    import Controls from "#lib/components/page/Tabs.svelte";
     import { javascriptGenerator } from "blockly/javascript";
-    import { injectOptions, defaultBlockly, defaultTiles, blocks, toolbox } from "$lib/blockly";
-    import { addBlockToBlockly } from "$lib/blocklypain";
-    import Renderer from "$lib/render/webgl2.svelte";
+    import { injectOptions, defaultBlockly, defaultTiles, blocks, toolbox } from "#lib/blockly.ts";
+    import { addBlockToBlockly } from "#lib/blocklypain.ts";
+    import Renderer from "#lib/render/webgl2.svelte.ts";
     import {
         canvasSource,
         height,
@@ -18,20 +18,20 @@
         type PhotoSave,
         type Save,
         type Tile
-    } from "$lib/stores.svelte";
+    } from "#lib/stores.svelte.ts";
     import { Events, inject, serialization, type WorkspaceSvg } from "blockly";
-    import Tiles from "../lib/components/page/Tiles.svelte";
-    import Saves from "../lib/components/page/Saves.svelte";
-    import zelosAntLogo from "$lib/assets/zelos_ant.png";
-    import Link from "../lib/components/Link.svelte";
-    import sync from "$lib/sync.svelte";
+    import Tiles from "#lib/components/page/Tiles.svelte";
+    import Saves from "#lib/components/page/Saves.svelte";
+    import zelosAntLogo from "#lib/assets/zelos_ant.png";
+    import Link from "#lib/components/Link.svelte";
+    import sync from "#lib/sync.svelte.ts";
     import { devicePixelRatio, innerHeight } from "svelte/reactivity/window";
     import { fade } from "svelte/transition";
-    import { getBackgroundColour, getForegroundColour, hexToRgb } from "$lib/util";
-    import { replaceState } from "$app/navigation";
-    import { browser, dev } from "$app/environment";
+    import { getBackgroundColour, getForegroundColour, hexToRgb } from "#lib/util.ts";
+    import { goto } from "$app/navigation";
+    import { browser, dev } from "$app/env";
     import type { Attachment } from "svelte/attachments";
-    import Game from "$lib/Game.svelte";
+    import Game from "#lib/Game.svelte.ts";
     // Currently broken
     // import { registerContinuousToolbox } from "@blockly/continuous-toolbox";
 
@@ -82,7 +82,7 @@
             const url = new URL(window.location.href);
             url.searchParams.delete("s");
             sharedSave = null;
-            replaceState(url.toString(), {});
+            void goto(url, { shallow: true, replace: true });
         }
     }
 

@@ -6,13 +6,13 @@
         tick,
         canvasSource,
         recordingOptions
-    } from "$lib/stores.svelte";
+    } from "#lib/stores.svelte.ts";
     import { SvelteMap } from "svelte/reactivity";
     import Button from "../Button.svelte";
-    import { dev } from "$app/environment";
+    import { dev } from "$app/env";
     import IconButton from "../IconButton.svelte";
-    import type Renderer from "$lib/render/webgl2.svelte";
-    import Game from "$lib/Game.svelte";
+    import type Renderer from "#lib/render/webgl2.svelte.ts";
+    import Game from "#lib/Game.svelte.ts";
 
     let {
         game,

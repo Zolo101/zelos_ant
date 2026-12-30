@@ -1,9 +1,9 @@
 <script lang="ts">
-    import { tiles, type RGB, type Tile } from "$lib/stores.svelte";
-    import type Renderer from "$lib/render/webgl2.svelte";
-    import { rgbToHex } from "$lib/util";
+    import { tiles, type RGB, type Tile } from "#lib/stores.svelte.ts";
+    import type Renderer from "#lib/render/webgl2.svelte.ts";
+    import { rgbToHex } from "#lib/util.ts";
     import type { WorkspaceSvg } from "blockly";
-    import Game from "$lib/Game.svelte";
+    import Game from "#lib/Game.svelte.ts";
 
     let {
         renderer,
