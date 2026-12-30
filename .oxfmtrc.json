@@ -1,0 +1,8 @@
+{
+    "tabWidth": 4,
+    "trailingComma": "none",
+    "printWidth": 100,
+    "htmlWhitespaceSensitivity": "strict",
+    "sortPackageJson": false,
+    "ignorePatterns": ["pnpm-lock.yaml", "package-lock.json", "yarn.lock", "bun.lock", "bun.lockb"]
+}

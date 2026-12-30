@@ -94,7 +94,6 @@ export default class Game {
         }
 
         // Vite only recognises this exact URL constructor form when bundling a worker.
-        // eslint-disable-next-line svelte/prefer-svelte-reactivity
         const worker = new Worker(new URL("./simulation.worker.ts", import.meta.url), {
             type: "module"
         });

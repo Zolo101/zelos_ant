@@ -22,6 +22,7 @@ In the future you'll also be able to explore rules made by other users.
 - **Netlify** for hosting
 - **SvelteKit** as fullstack framework
 - **Umami** for analytics
+
 <!-- - **PocketBase** as online levels -->
 
 ## Contribute

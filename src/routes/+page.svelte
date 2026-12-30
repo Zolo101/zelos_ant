@@ -547,8 +547,8 @@
 
                 <p>
                     zelo's ant is an interactive
-                    <Link href="https://en.wikipedia.org/wiki/Langton%27s_ant">Langton's ant</Link> simulator
-                    on the web. Create your own rules and see what patterns the ant makes.
+                    <Link href="https://en.wikipedia.org/wiki/Langton%27s_ant">Langton's ant</Link>
+                    simulator on the web. Create your own rules and see what patterns the ant makes.
                 </p>
 
                 <br />
